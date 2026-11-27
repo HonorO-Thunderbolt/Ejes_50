@@ -22,6 +22,6 @@ int main(){
     int m[N][N] = {{2,3,4},{0,5,6},{0,0,7}};
     mostrar(m,0,0);
     cout<<endl;
-    cout<<VerfCerosDiagonalInferior(m,1,0);
+    cout<<VerfCerosDiagonalInferior(m,0,0);
     return 0;
 }
